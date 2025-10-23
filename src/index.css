@@ -1,0 +1,80 @@
+body {
+  background-color: #1e1e1e;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#pomodoro {
+  background: #2e2e2e;
+  padding: 2rem;
+  border-radius: 1rem;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+  width: 350px;
+}
+
+h1 {
+  margin-bottom: 1rem;
+}
+
+.length-controls {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.control-box {
+  width: 45%;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+button {
+  background: #00bcd4;
+  border: none;
+  color: white;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0097a7;
+}
+
+.timer {
+  margin: 1.5rem 0;
+  background: #111;
+  padding: 1rem;
+  border-radius: 1rem;
+}
+
+#time-left {
+  font-size: 2rem;
+  color: #00e676;
+  margin-top: 0.25rem;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+#start_stop {
+  background: #4caf50;
+}
+
+#reset {
+  background: #f44336;
+}
